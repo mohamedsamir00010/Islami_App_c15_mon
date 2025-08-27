@@ -16,7 +16,7 @@ class _SebhaViewState extends State<SebhaView> {
   late String tasbehTitle=tasbehList[0];
   int counter=0 ;
   double turns = 0;
-  int mo =0;
+  int zeker_No =0;
   @override
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
@@ -96,13 +96,13 @@ class _SebhaViewState extends State<SebhaView> {
     counter++;
     turns = turns + (pi/33);
     if(counter==34 ){
-      if(mo<2) {
-        mo++;
-        tasbehTitle = tasbehList[mo];
+      if(zeker_No<2) {
+        zeker_No++;
+        tasbehTitle = tasbehList[zeker_No];
       }
      else {
-        mo =0;
-        tasbehTitle = tasbehList[mo];
+        zeker_No =0;
+        tasbehTitle = tasbehList[zeker_No];
       }
       counter=0;
     }
